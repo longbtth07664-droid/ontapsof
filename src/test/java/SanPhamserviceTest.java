@@ -33,7 +33,7 @@ class SanPhamserviceTest {
     @Test
     public void HL_bien2(){
         SanPham sp = new SanPham("sp01","laptop",2026,100,1,"dien tu");
-        assertThrows(IllegalArgumentException.class,() -> sevice.themsanpham(sp));
+        assertTrue(sevice.themsanpham(sp));
     }
     @Test
     public void VALIDATE_matontai(){
